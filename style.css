@@ -1,0 +1,102 @@
+.car {
+    background-color: green;
+    text-align: center;
+    padding: 10px 0;
+}
+.car a {
+    text-decoration: none;
+    color: white;
+    margin: 0 100px;
+    font-size: 100px;
+}
+body {
+    padding: 0;
+    margin: 0;
+}
+.tema {
+    background-image: url(img/background.jpg);
+    padding: 300px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.tema p {
+    position: absolute;
+    bottom: 0;
+    right: 10px;
+}
+.tema h1 {
+    width: 60%;
+    font-size: 60px;
+    text-align: center;
+}
+span {
+    font-weight: 700;
+    font-style: normal;
+}
+li {
+    font-style: italic;
+    font-size: 50px;
+}
+.fact h2 {
+    color: red;
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 0;
+}
+.fact {
+    background-color: green;
+    padding: 20px;
+}
+.img {
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+}
+.img img {
+    margin: 10px;
+}
+.red {
+    border: 3px red solid;
+}
+.blue {
+    border: 3px blue solid;
+}
+.green {
+    border: 3px green solid;
+}
+.yellow {
+    border: 3px yellow solid;
+}
+.picture {
+    text-align: center;
+    color: brown;
+    text-decoration: underline;
+}
+.final {
+    text-align: center;
+    background-color: rgb(152, 230, 117);
+}
+input {
+    border-radius: 5px;
+    border-color: aqua;
+    padding: 15px;
+}
+.button {
+    color: black;
+    background-color: red;
+}
+.final h2 {
+    color: brown;
+    text-decoration: underline;
+}
+form {
+    border: 10px solid darkgreen;
+    width: 29%;
+    margin: 0 auto;
+}
+textarea {
+    width: 80%;
+    height: 80px;
+    padding: 5px;
+}
